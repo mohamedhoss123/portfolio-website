@@ -1,119 +1,275 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact — Mohammad Hossam Gharib</title>
-<meta name="description" content="Contact details and a project brief form.">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body id="top">
-<header>
-  <div class="bar">
-    <a class="brand" href="index.html">mohammad_hossam</a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="blog.html">Blog</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-  <div class="page-head">
-    <p class="crumb"><a href="index.html">home</a> / contact</p>
-    <p class="eyebrow">// let's build</p>
-    <h1>Contact</h1>
-    <p>Internships, freelance projects or a question about something I wrote — all welcome.</p>
-  </div>
-
-  <div class="contact">
-    <aside class="panel">
-      <h2>Reach me</h2>
-      <ul>
-        <li><b>Email</b><a href="mailto:mohamedhossam.dev@gmail.com">mohamedhossam.dev@gmail.com</a></li>
-        <li><b>Phone</b><a href="tel:+201100353314">+20 110 035 3314</a></li>
-        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/mohamed-hossam-5a3b3b277/" target="_blank" rel="noopener">linkedin.com/in/mohamed-hossam-5a3b3b277</a></li>
-        <li><b>Location</b>Suez, Egypt</li>
-      </ul>
-      <h3>Availability</h3>
-      <p>Open to internships and freelance work. Typical reply within 48 hours.</p>
-    </aside>
-
-    <form action="#" method="post" aria-labelledby="form-title">
-      <h2 id="form-title">Project brief</h2>
-      <p>Fields marked * are required. This is a static demo form.</p>
-
-      <fieldset>
-        <legend>About you</legend>
-        <div class="row">
-          <div><label for="name">Full name *</label><input type="text" id="name" name="name" autocomplete="name" required></div>
-          <div><label for="email">Email *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
-        </div>
-        <div class="row">
-          <div><label for="password">Portal password *</label><input type="password" id="password" name="password" minlength="8" autocomplete="new-password" required></div>
-          <div><label for="company">Company / university</label><input type="text" id="company" name="company" autocomplete="organization"></div>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>The project</legend>
-        <div class="row">
-          <div>
-            <label for="type">Project type *</label>
-            <select id="type" name="type" required>
-              <option value="">Choose a type</option>
-              <option>Web application</option>
-              <option>API / backend</option>
-              <option>Distributed system</option>
-              <option>Mentoring</option>
-            </select>
-          </div>
-          <div><label for="budget">Budget (USD)</label><input type="number" id="budget" name="budget" min="100" max="50000" step="100"></div>
-        </div>
-        <div class="row">
-          <div><label for="date">Preferred start date</label><input type="date" id="date" name="date"></div>
-          <div>
-            <label for="timeline">Timeline</label>
-            <select id="timeline" name="timeline">
-              <option>Flexible</option>
-              <option>Within 2 weeks</option>
-              <option>Within a month</option>
-            </select>
-          </div>
-        </div>
-        <p><strong>Engagement *</strong></p>
-        <label class="check"><input type="radio" name="engagement" value="freelance" required> Freelance project</label>
-        <label class="check"><input type="radio" name="engagement" value="internship"> Internship</label>
-        <label class="check"><input type="radio" name="engagement" value="part-time"> Part-time</label>
-      </fieldset>
-
-      <fieldset>
-        <legend>Scope</legend>
-        <label class="check"><input type="checkbox" name="services" value="api"> API design and backend</label>
-        <label class="check"><input type="checkbox" name="services" value="architecture"> Architecture review</label>
-        <label class="check"><input type="checkbox" name="services" value="frontend"> Frontend implementation</label>
-        <label class="check"><input type="checkbox" name="services" value="mentoring"> Mentoring / code review</label>
-        <label for="message">Project summary *</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-        <label class="check"><input type="checkbox" name="consent" value="yes" required> I agree to be contacted.</label>
-      </fieldset>
-
-      <div class="actions-form">
-        <button class="button" type="submit">Send brief</button>
-        <button class="button alt" type="reset">Reset</button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Mohammad Hossam Gharib</title>
+    <meta
+      name="description"
+      content="Contact details and a project brief form."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar" id="header-bar">
+        <a class="brand" href="index.html">mohammad_hossam</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-    </form>
-  </div>
+    </header>
+    <main class="wrap">
+      <div class="page-head">
+        <p class="crumb"><a href="index.html">home</a> / contact</p>
+        <p class="eyebrow">// let's build</p>
+        <h1>Contact</h1>
+        <p>
+          Internships, freelance projects or a question about something I wrote
+          — all welcome.
+        </p>
+      </div>
 
-  <section>
-    <h2>FAQ</h2>
-    <details><summary>Do you work remotely?</summary><p>Yes. I am based in Suez, Egypt (UTC+2) and work with teams across time zones.</p></details>
-    <details><summary>Can you join an existing codebase?</summary><p>Yes. I start by reading, running the tests and documenting the parts that are unclear.</p></details>
-    <details><summary>Why does the form ask for a password?</summary><p>It demonstrates the password input required by the course checklist. Nothing is stored in this static demo.</p></details>
-  </section>
-</main>
-<footer><div class="bar"><p>© 2026 Mohammad Hossam Gharib · <a href="contact.html">Contact</a></p></div></footer>
-<a class="top" href="#top" aria-label="Back to top">↑</a>
-</body>
+      <div class="contact">
+        <aside class="panel">
+          <h2>Reach me</h2>
+          <ul>
+            <li>
+              <b>Email</b
+              ><a href="mailto:mohamedhossam.dev@gmail.com"
+                >mohamedhossam.dev@gmail.com</a
+              >
+            </li>
+            <li>
+              <b>Phone</b><a href="tel:+201100353314">+20 110 035 3314</a>
+            </li>
+            <li>
+              <b>LinkedIn</b
+              ><a
+                href="https://www.linkedin.com/in/mohamed-hossam-5a3b3b277/"
+                target="_blank"
+                rel="noopener"
+                >linkedin.com/in/mohamed-hossam-5a3b3b277</a
+              >
+            </li>
+            <li><b>Location</b>Suez, Egypt</li>
+          </ul>
+          <h3>Availability</h3>
+          <p>
+            Open to internships and freelance work. Typical reply within 48
+            hours.
+          </p>
+        </aside>
+
+        <form id="contact-form" action="#" method="post" aria-labelledby="form-title">
+          <h2 id="form-title">Project brief</h2>
+          <p>Fields marked * are required. This is a static demo form.</p>
+
+          <fieldset>
+            <legend>About you</legend>
+            <div class="row">
+              <div>
+                <label for="name">Full name *</label
+                ><input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div>
+                <label for="email">Email *</label
+                ><input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <label for="password">Portal password *</label
+                ><input
+                  type="password"
+                  id="password"
+                  name="password"
+                  minlength="8"
+                  autocomplete="new-password"
+                  required
+                />
+              </div>
+              <div>
+                <label for="company">Company / university</label
+                ><input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>The project</legend>
+            <div class="row">
+              <div>
+                <label for="type">Project type *</label>
+                <select id="type" name="type" required>
+                  <option value="">Choose a type</option>
+                  <option>Web application</option>
+                  <option>API / backend</option>
+                  <option>Distributed system</option>
+                  <option>Mentoring</option>
+                </select>
+              </div>
+              <div>
+                <label for="budget">Budget (USD)</label
+                ><input
+                  type="number"
+                  id="budget"
+                  name="budget"
+                  min="100"
+                  max="50000"
+                  step="100"
+                />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <label for="date">Preferred start date</label
+                ><input type="date" id="date" name="date" />
+              </div>
+              <div>
+                <label for="timeline">Timeline</label>
+                <select id="timeline" name="timeline">
+                  <option>Flexible</option>
+                  <option>Within 2 weeks</option>
+                  <option>Within a month</option>
+                </select>
+              </div>
+            </div>
+            <p><strong>Engagement *</strong></p>
+            <div class="check">
+              <input
+                type="radio"
+                name="engagement"
+                value="freelance"
+                id="engagement-freelance"
+                required
+              /><label for="engagement-freelance">Freelance project</label>
+            </div>
+            <div class="check">
+              <input
+                type="radio"
+                name="engagement"
+                value="internship"
+                id="engagement-internship"
+              /><label for="engagement-internship">Internship</label>
+            </div>
+            <div class="check">
+              <input
+                type="radio"
+                name="engagement"
+                value="part-time"
+                id="engagement-part-time"
+              /><label for="engagement-part-time">Part-time</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Scope</legend>
+            <div class="check">
+              <input
+                type="checkbox"
+                name="services"
+                value="api"
+                id="services-api"
+              /><label for="services-api">API design and backend</label>
+            </div>
+            <div class="check">
+              <input
+                type="checkbox"
+                name="services"
+                value="architecture"
+                id="services-architecture"
+              /><label for="services-architecture">Architecture review</label>
+            </div>
+            <div class="check">
+              <input
+                type="checkbox"
+                name="services"
+                value="frontend"
+                id="services-frontend"
+              /><label for="services-frontend">Frontend implementation</label>
+            </div>
+            <div class="check">
+              <input
+                type="checkbox"
+                name="services"
+                value="mentoring"
+                id="services-mentoring"
+              /><label for="services-mentoring">Mentoring / code review</label>
+            </div>
+            <label for="message">Project summary *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="check">
+              <input
+                type="checkbox"
+                name="consent"
+                value="yes"
+                id="consent"
+                required
+              /><label for="consent">I agree to be contacted.</label>
+            </div>
+          </fieldset>
+
+          <div class="actions-form">
+            <button class="button" type="submit">Send brief</button>
+            <button class="button alt" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <section>
+        <h2>FAQ</h2>
+        <details>
+          <summary>Do you work remotely?</summary>
+          <p>
+            Yes. I am based in Suez, Egypt (UTC+2) and work with teams across
+            time zones.
+          </p>
+        </details>
+        <details>
+          <summary>Can you join an existing codebase?</summary>
+          <p>
+            Yes. I start by reading, running the tests and documenting the parts
+            that are unclear.
+          </p>
+        </details>
+        <details>
+          <summary>Why does the form ask for a password?</summary>
+          <p>
+            It demonstrates the password input required by the course checklist.
+            Nothing is stored in this static demo.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="bar">
+        <p>
+          © 2026 Mohammad Hossam Gharib · <a href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <a class="top" href="#top" aria-label="Back to top">↑</a>
+    <script src="js/main.js"></script>
+  </body>
 </html>

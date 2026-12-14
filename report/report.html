@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mini Project 2 Report — Mohammad Hossam Gharib</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 17mm 15mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        margin: 0;
+        color: #111;
+        font-family: "DejaVu Sans", Arial, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.5;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+      }
+      h1 {
+        margin: 0 0 0.4rem;
+        font-size: 27pt;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        margin: 1.6rem 0 0.7rem;
+        padding-bottom: 0.3rem;
+        border-bottom: 1px solid #d8d8d8;
+        font-size: 15pt;
+      }
+      h3 {
+        margin: 1.1rem 0 0.35rem;
+        font-size: 11.5pt;
+      }
+      p {
+        margin: 0 0 0.65rem;
+      }
+      a {
+        color: #111;
+      }
+      code {
+        padding: 0.05rem 0.25rem;
+        border-radius: 3px;
+        background: #f1f1f1;
+        font-family: "DejaVu Sans Mono", monospace;
+        font-size: 0.86em;
+        white-space: nowrap;
+      }
+      .cover {
+        display: flex;
+        flex-direction: column;
+        min-height: 255mm;
+        break-after: page;
+      }
+      .kicker {
+        margin: 0 0 1.2rem;
+        color: #555;
+        font-size: 8.5pt;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .subtitle {
+        margin: 0 0 2rem;
+        color: #555;
+        font-size: 12pt;
+      }
+      .cover-meta {
+        margin-top: auto;
+        padding-top: 1.2rem;
+        border-top: 1px solid #d8d8d8;
+      }
+      .cover-meta div {
+        display: flex;
+        gap: 1rem;
+        padding: 0.35rem 0;
+        border-bottom: 1px dotted #ddd;
+      }
+      .cover-meta span {
+        width: 105px;
+        color: #666;
+        font-size: 8.5pt;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+      .cover-meta strong,
+      .cover-meta a {
+        font-size: 10pt;
+        text-decoration: none;
+      }
+      .lead {
+        font-size: 11pt;
+      }
+      .feature-table,
+      .requirement-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 8.4pt;
+      }
+      .feature-table th,
+      .feature-table td,
+      .requirement-table th,
+      .requirement-table td {
+        padding: 0.35rem 0.45rem;
+        border: 1px solid #d8d8d8;
+        vertical-align: top;
+        text-align: left;
+      }
+      .feature-table tr,
+      .requirement-table tr {
+        break-inside: avoid;
+      }
+      .feature-table th,
+      .requirement-table th {
+        background: #f2f2f2;
+        font-size: 8.2pt;
+      }
+      .requirement-table td:first-child {
+        width: 22%;
+        font-weight: 700;
+      }
+      .requirement-table td:last-child {
+        width: 25%;
+        color: #444;
+      }
+      .shot {
+        width: 100%;
+        border: 1px solid #d8d8d8;
+        border-radius: 3px;
+      }
+      figure {
+        margin: 0 0 0.9rem;
+        break-inside: avoid;
+      }
+      figcaption {
+        margin-top: 0.25rem;
+        color: #555;
+        font-size: 8.3pt;
+        line-height: 1.35;
+      }
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.55rem;
+      }
+      .pair figure {
+        margin: 0;
+      }
+      .full {
+        margin-bottom: 0.9rem;
+      }
+      .mobile-check {
+        display: grid;
+        grid-template-columns: 40% 1fr;
+        gap: 1.1rem;
+        align-items: start;
+        break-inside: avoid;
+      }
+      .mobile-check figure {
+        margin: 0;
+      }
+      .mobile-check p {
+        color: #444;
+        font-size: 9pt;
+      }
+      .note {
+        padding: 0.6rem 0.8rem;
+        border-left: 3px solid #111;
+        background: #f7f7f7;
+        font-size: 9pt;
+      }
+      .small {
+        color: #555;
+        font-size: 8.8pt;
+      }
+      ul,
+      ol {
+        margin: 0 0 0.8rem;
+        padding-left: 1.2rem;
+      }
+      li {
+        margin-bottom: 0.3rem;
+      }
+      .page-break {
+        break-before: page;
+      }
+      .keep {
+        break-inside: avoid;
+      }
+      @media print {
+        a {
+          text-decoration: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Cover -->
+    <section class="cover">
+      <p class="kicker">Web Development — Individual Mini Project</p>
+      <h1>Interactive Portfolio Website</h1>
+      <p class="subtitle">Mini Project 2 — JavaScript and the DOM</p>
+      <p class="lead">
+        A four-page personal portfolio with a blog reading list, live search and
+        an accessible, validated contact form.
+      </p>
+      <div class="cover-meta">
+        <div><span>Student</span><strong>Mohammad Hossam Gharib</strong></div>
+        <div><span>Student ID</span><strong>224115065</strong></div>
+        <div><span>Supervised by</span><strong>Dr. Alwan Atta</strong></div>
+        <div>
+          <span>Live site</span>
+          <a href="https://mohamedhoss123.github.io/portfolio-website/"
+            >mohamedhoss123.github.io/portfolio-website/</a
+          >
+        </div>
+        <div><span>Project type</span><strong>Continues Mini Project 1</strong></div>
+      </div>
+    </section>
+
+    <!-- 1 -->
+    <h2>1. Topic and continuation</h2>
+    <p>
+      This project continues the portfolio website from Mini Project 1. The
+      website has four pages — Home, Projects, Blog and Contact — and keeps the
+      same black-and-white visual style, header, navigation and footer. The HTML
+      is unchanged and the existing CSS rules are unchanged. Mini Project 2 adds
+      one external file, <code>js/main.js</code>, at the end of every page, plus a
+      small section at the end of <code>css/style.css</code> that styles the new
+      JavaScript interfaces.
+    </p>
+    <p>
+      The JavaScript adds a reading list to the Blog page, live search to the
+      Projects and Blog pages, and client-side validation to the contact form. A
+      visitor can save blog posts, open the reading-list drawer, search for a
+      project or post, and submit the form. The form is a static demo: it
+      validates the values but does not send them to a server. The FAQ uses native
+      HTML <code>&lt;details&gt;</code> elements and needs no JavaScript.
+    </p>
+    <p class="note">
+      No framework, build step or package manager is used. The page loads one
+      external script, and every event listener is attached with
+      <code>addEventListener</code>; there are no inline <code>onclick</code>
+      attributes.
+    </p>
+
+    <!-- 2 -->
+    <h2>2. Interactive features</h2>
+    <table class="feature-table">
+      <thead>
+        <tr>
+          <th style="width: 5%">#</th>
+          <th style="width: 22%">Feature</th>
+          <th>What it does</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Blog reading list</td>
+          <td>
+            Saves or removes a blog post, shows the number saved in the header,
+            lists the saved posts in a drawer, and keeps them after a reload with
+            <code>localStorage</code>.
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Live search</td>
+          <td>
+            Filters the project or blog cards while the visitor types.
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Contact form validation</td>
+          <td>
+            Reads the form with <code>FormData</code>, prevents submission, shows
+            a clear message beside each invalid field, and shows a success summary
+            when the form is valid.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 3 -->
+    <h2 class="page-break">3. Screenshots before and after interaction</h2>
+    <p class="small">
+      All screenshots were taken in Chrome at a desktop width of 1440px. The
+      mobile check at the end uses a 390px viewport.
+    </p>
+
+    <h3>3.1 Blog reading list</h3>
+    <div class="pair">
+      <figure>
+        <img class="shot" src="screenshots/01-save-before.png" alt="Blog page before saving a post" />
+        <figcaption>
+          <strong>Before:</strong> the header counter is hidden and every blog
+          post shows a Save button.
+        </figcaption>
+      </figure>
+      <figure>
+        <img class="shot" src="screenshots/02-save-after.png" alt="Blog page after saving the first post" />
+        <figcaption>
+          <strong>After:</strong> the counter shows 1 and the first post’s button
+          changes to Saved.
+        </figcaption>
+      </figure>
+    </div>
+    <figure class="full">
+      <img class="shot" src="screenshots/03-reading-list.png" alt="Reading list drawer with one saved blog post" />
+      <figcaption>
+        The reading-list drawer after saving the first blog post. The saved item
+        links back to its post and has a Remove button. The drawer is created by
+        JavaScript and is only built on the Blog page.
+      </figcaption>
+    </figure>
+
+    <h3>3.2 Live search</h3>
+    <div class="pair">
+      <figure>
+        <img class="shot" src="screenshots/04-search-before.png" alt="Projects page before searching" />
+        <figcaption>
+          <strong>Before:</strong> the Projects page shows both case studies.
+        </figcaption>
+      </figure>
+      <figure>
+        <img class="shot" src="screenshots/05-search-after.png" alt="Projects page filtered to VidFlow" />
+        <figcaption>
+          <strong>After:</strong> typing “vidflow” hides GU Halls and keeps
+          VidFlow visible.
+        </figcaption>
+      </figure>
+    </div>
+
+    <h3>3.3 Contact form validation</h3>
+    <div class="pair">
+      <figure>
+        <img class="shot" src="screenshots/06-form-before.png" alt="Contact form before submission" />
+        <figcaption>
+          <strong>Before:</strong> the empty project brief form.
+        </figcaption>
+      </figure>
+      <figure>
+        <img class="shot" src="screenshots/07-form-errors.png" alt="Contact form showing validation errors" />
+        <figcaption>
+          <strong>After an invalid submit:</strong> messages appear beside the
+          name, email, password and project-type fields, and the first invalid
+          field receives focus.
+        </figcaption>
+      </figure>
+    </div>
+    <figure class="full">
+      <img class="shot" src="screenshots/08-form-success.png" alt="Contact form success summary" />
+      <figcaption>
+        <strong>After a valid submit:</strong> the page shows a success summary
+        above the form. Nothing is sent because the form is a static demo.
+      </figcaption>
+    </figure>
+
+    <div class="keep">
+      <h3>3.4 Mobile check</h3>
+      <div class="mobile-check">
+        <figure>
+          <img class="shot" src="screenshots/09-mobile-home.png" alt="Portfolio at 390px width" />
+          <figcaption>
+            The Home page at a 390px phone width.
+          </figcaption>
+        </figure>
+        <div>
+          <p>
+            The same layout works on a phone. The project cards stack in one
+            column, and the navigation wraps into the header. The reading-list
+            button is absent here because the reading list is built only on the
+            Blog page.
+          </p>
+          <p>
+            The search toolbar and form use the existing responsive rules from
+            Mini Project 1: rows become one column and the action buttons stretch
+            to the available width.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <h2 class="page-break">4. Where each JavaScript requirement is used</h2>
+    <p class="small">
+      All references are to <code>js/main.js</code> unless stated otherwise. The
+      function name is included so the line can be found even if the file is
+      formatted differently.
+    </p>
+    <table class="requirement-table">
+      <thead>
+        <tr>
+          <th>Requirement</th>
+          <th>File and line / function</th>
+          <th>How it is used</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>One external script at the end of <code>&lt;body&gt;</code></td>
+          <td>
+            <code>index.html:175</code>, <code>projects.html:100</code>,
+            <code>blog.html:64</code>, <code>contact.html:273</code>;
+            <code>js/main.js:1–294</code>
+          </td>
+          <td>Every page loads the same external file after the footer; no inline event attributes.</td>
+        </tr>
+        <tr>
+          <td><code>getElementById</code></td>
+          <td>
+            <code>buildReadingListUI()</code> 44, 74–75;
+            <code>setDrawer()</code> 74–75, 81; <code>render()</code> 88, 91;
+            <code>setupClicks()</code> 155; <code>setupSearch()</code> 166;
+            <code>setupForm()</code> 189
+          </td>
+          <td>Finds the header bar, drawer, saved list, count, form and success box.</td>
+        </tr>
+        <tr>
+          <td><code>querySelector</code></td>
+          <td>
+            <code>addSaveButtons()</code> 125
+          </td>
+          <td>Selects the post heading inside each blog card.</td>
+        </tr>
+        <tr>
+          <td><code>querySelectorAll</code></td>
+          <td>
+            <code>render()</code> 112; <code>addSaveButtons()</code> 124;
+            <code>setupSearch()</code> 167; <code>clearFieldError()</code>
+            270–271; <code>clearFormErrors()</code> 277–278
+          </td>
+          <td>Collects save buttons, blog cards, search cards and form errors.</td>
+        </tr>
+        <tr>
+          <td><code>parentElement</code></td>
+          <td>
+            <code>showError()</code> 259
+          </td>
+          <td>Moves from a radio or checkbox to its surrounding row to place the error message.</td>
+        </tr>
+        <tr>
+          <td><code>children</code></td>
+          <td><code>render()</code> 105</td>
+          <td>Clears the old saved rows before appending the new fragment.</td>
+        </tr>
+        <tr>
+          <td><code>closest</code></td>
+          <td><code>setupClicks()</code> 143, 149, 154, 159</td>
+          <td>Finds the clicked Save button, Remove button, drawer toggle or Close/link from the event target.</td>
+        </tr>
+        <tr>
+          <td><code>nextElementSibling</code></td>
+          <td><code>render()</code> 90</td>
+          <td>Gets the empty-state message that follows the saved list in the drawer.</td>
+        </tr>
+        <tr>
+          <td><code>textContent</code></td>
+          <td>
+            <code>createEl()</code> 8; <code>render()</code> 109, 115;
+            <code>addSaveButtons()</code> 128, 134; <code>setupSearch()</code>
+            172
+          </td>
+          <td>Writes item titles, counts and button text; reads card text for search.</td>
+        </tr>
+        <tr>
+          <td><code>setAttribute</code></td>
+          <td>
+            <code>buildReadingListUI()</code> 50–51, 59; <code>setDrawer()</code>
+            78; <code>render()</code> 101, 116; <code>addSaveButtons()</code>
+            132; <code>setupForm()</code> 232; <code>showError()</code> 263
+          </td>
+          <td>Sets ARIA state, labels and the form’s role/error state.</td>
+        </tr>
+        <tr>
+          <td><code>dataset</code></td>
+          <td>
+            <code>render()</code> 100, 113; <code>addSaveButtons()</code> 128,
+            133–134; <code>setupClicks()</code> 145, 151;
+            <code>setupSearch()</code> 172; <code>showError()</code> 261
+          </td>
+          <td>Stores each post’s id and title on the button, the search text on each card, and the error key.</td>
+        </tr>
+        <tr>
+          <td><code>classList</code> — add, remove, toggle</td>
+          <td>
+            <code>setDrawer()</code> 79–80; <code>render()</code> 114
+          </td>
+          <td>Adds/removes the drawer-open class and toggles the saved state on buttons.</td>
+        </tr>
+        <tr>
+          <td><code>style</code></td>
+          <td><code>setupSearch()</code> 173</td>
+          <td>Sets <code>card.style.display</code> to show or hide a search result.</td>
+        </tr>
+        <tr>
+          <td><code>createElement</code></td>
+          <td>
+            <code>createEl()</code> 6; <code>buildReadingListUI()</code> 46, 55
+            (and every <code>createEl()</code> call)
+          </td>
+          <td>Creates the header button, drawer, saved rows, Save buttons, errors and success box.</td>
+        </tr>
+        <tr>
+          <td><code>append</code></td>
+          <td>
+            <code>buildReadingListUI()</code> 54, 70; <code>render()</code>
+            102–103, 106; <code>addSaveButtons()</code> 135;
+            <code>setupForm()</code> 233
+          </td>
+          <td>Adds the button to the header, the drawer to the body, rows to the fragment and the button to each card.</td>
+        </tr>
+        <tr>
+          <td><code>prepend</code></td>
+          <td><code>setupForm()</code> 241</td>
+          <td>Places the success summary at the top of the form.</td>
+        </tr>
+        <tr>
+          <td><code>remove</code></td>
+          <td>
+            <code>render()</code> 105; <code>setupForm()</code> 205, 250;
+            <code>clearFieldError()</code> 270; <code>clearFormErrors()</code>
+            277
+          </td>
+          <td>Removes old saved rows, old success boxes and field-error messages.</td>
+        </tr>
+        <tr>
+          <td><code>DocumentFragment</code></td>
+          <td><code>render()</code> 93, 106</td>
+          <td>Builds all saved rows off-screen and appends them in one operation.</td>
+        </tr>
+        <tr>
+          <td><code>click</code></td>
+          <td><code>setupClicks()</code> 142</td>
+          <td>Handles the delegated body clicks.</td>
+        </tr>
+        <tr>
+          <td><code>input</code></td>
+          <td><code>setupSearch()</code> 176; <code>setupForm()</code> 244</td>
+          <td>Filters as the visitor types and clears a field’s error while editing.</td>
+        </tr>
+        <tr>
+          <td><code>keydown</code></td>
+          <td><code>setupSearch()</code> 177</td>
+          <td>Clears the search when the visitor presses Escape.</td>
+        </tr>
+        <tr>
+          <td><code>submit</code></td>
+          <td><code>setupForm()</code> 192</td>
+          <td>Runs the custom validation instead of the browser’s default submit.</td>
+        </tr>
+        <tr>
+          <td>Event object: <code>target</code>, <code>key</code></td>
+          <td>
+            <code>setupClicks()</code> 143, 149, 154, 159;
+            <code>setupForm()</code> 245; <code>setupSearch()</code> 178
+          </td>
+          <td>Reads the clicked element from <code>event.target</code> and the pressed key from <code>event.key</code>.</td>
+        </tr>
+        <tr>
+          <td>Event delegation on a parent</td>
+          <td><code>setupClicks()</code> 142–162</td>
+          <td>
+            One body listener handles blog Save buttons and the Remove buttons
+            created later by <code>render()</code>.
+          </td>
+        </tr>
+        <tr>
+          <td><code>FormData</code></td>
+          <td><code>setupForm()</code> 194</td>
+          <td>Reads all form values by their <code>name</code> attributes.</td>
+        </tr>
+        <tr>
+          <td><code>preventDefault()</code></td>
+          <td><code>setupForm()</code> 193</td>
+          <td>Stops the static form from navigating or reloading the page.</td>
+        </tr>
+        <tr>
+          <td>Validation and on-page messages</td>
+          <td>
+            <code>setupForm()</code> 207–228; <code>showError()</code> 255–264;
+            <code>clearFieldError()</code> 266–274;
+            <code>clearFormErrors()</code> 276–283
+          </td>
+          <td>
+            Checks the name length, email pattern, password length, project type,
+            engagement, summary length and consent; displays and clears inline
+            errors.
+          </td>
+        </tr>
+        <tr>
+          <td>State array</td>
+          <td>
+            <code>savedItems</code> 14–20; <code>toggleSaved()</code> 27–33;
+            <code>removeSaved()</code> 35–39
+          </td>
+          <td>The saved blog posts are kept in one array; every change updates that array first.</td>
+        </tr>
+        <tr>
+          <td><code>render()</code></td>
+          <td><code>render()</code> 87–120</td>
+          <td>Clears the list, redraws it from <code>savedItems</code>, updates the count and syncs every Save button.</td>
+        </tr>
+        <tr>
+          <td><code>localStorage</code></td>
+          <td>
+            <code>savedItems</code> 14–20; <code>saveAndRender()</code> 22–25;
+            key <code>mhg-reading-list-blog-v1</code> line 1
+          </td>
+          <td>Loads the saved posts on page load and saves them after every change.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 5 -->
+    <h2>5. How the JavaScript is organised</h2>
+    <p>
+      The file is divided into small functions with one job each. The main state
+      is <code>savedItems</code>, an array of objects with <code>id</code> and
+      <code>title</code>. The array is loaded from <code>localStorage</code> at
+      the top of the file; <code>saveAndRender()</code> writes it back and calls
+      <code>render()</code>; <code>render()</code> redraws the drawer and the Save
+      buttons from that array. This means the DOM is never the source of truth.
+    </p>
+    <p>
+      <code>init()</code> at line 285 calls the setup functions in order:
+      <code>buildReadingListUI()</code>, <code>addSaveButtons()</code>,
+      <code>render()</code>, <code>setupClicks()</code>,
+      <code>setupSearch()</code> and <code>setupForm()</code>. The reading-list
+      UI and Save buttons are built only
+      when <code>isBlog</code> is true. The body-level click listener in
+      <code>setupClicks()</code> is the delegation point: it handles the Save
+      buttons that <code>addSaveButtons()</code> adds at startup and the Remove
+      buttons that <code>render()</code> creates later.
+    </p>
+    <p>
+      The form calls <code>preventDefault()</code>, reads values with
+      <code>new FormData(form)</code>, validates them and either shows inline
+      errors or prepends a success summary. The FAQ is plain HTML and needs no
+      JavaScript.
+    </p>
+
+    <!-- 6 -->
+    <h2>6. How to run</h2>
+    <ol>
+      <li>Open <code>index.html</code> directly in a browser, or serve the folder with <code>python3 -m http.server 8000</code> and visit <code>http://localhost:8000</code>.</li>
+      <li>Open the Blog page and use the Save buttons; open the Reading list button in the header to see the drawer.</li>
+      <li>Try the search field on the Projects and Blog pages and submit the Contact form (empty and valid).</li>
+      <li>Reload the Blog page to confirm the saved posts remain.</li>
+      <li>To reset the demo, open DevTools → Application → Local Storage and delete <code>mhg-reading-list-blog-v1</code>.</li>
+    </ol>
+
+    <h2>7. Notes and limitations</h2>
+    <ul>
+      <li>The contact form is a static demo; no data is sent to a server.</li>
+      <li>The reading list is blog-only; project cards do not have Save buttons.</li>
+      <li>The reading list is stored per browser and per origin; it does not sync between devices.</li>
+      <li>Search is client-side and case-insensitive; it only searches the visible project/blog cards.</li>
+      <li>The MP1 HTML and CSS are kept. A small CSS section at the end of <code>css/style.css</code> styles the interfaces created by <code>js/main.js</code>.</li>
+      <li>No frameworks, libraries, build step or external JavaScript are used.</li>
+    </ul>
+
+    <p class="small" style="margin-top: 2rem">
+      Mohammad Hossam Gharib · 224115065 · Mini Project 2 · JavaScript and the DOM
+    </p>
+  </body>
+</html>

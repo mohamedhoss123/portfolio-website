@@ -1,104 +1,177 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammad Hossam Gharib — Portfolio</title>
-<meta name="description" content="Portfolio of Mohammad Hossam Gharib, a Computer Science student and full-stack developer.">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body id="top">
-<header>
-  <div class="bar">
-    <a class="brand" href="index.html">mohammad_hossam</a>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="blog.html">Blog</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-  <section class="hero">
-    <p class="eyebrow">// portfolio</p>
-    <h1>Hi, I'm Mohammad.<br>I build systems that scale.</h1>
-    <p>Computer Science student at Galala University. I build scalable backends, event-driven systems and interfaces that stay out of the way.</p>
-    <div class="actions">
-      <a class="button" href="projects.html">View projects</a>
-      <a class="button alt" href="blog.html">Read the blog</a>
-    </div>
-    <div class="meta">
-      <div><strong>Suez, Egypt</strong>based in</div>
-      <div><strong>Distributed systems</strong>current focus</div>
-    </div>
-  </section>
-
-  <figure class="photo">
-    <img src="images/programming.jpg" alt="Programming code on a laptop screen" width="1200" height="801" loading="lazy">
-  </figure>
-
-  <section>
-    <p class="eyebrow">// about</p>
-    <h2>About me</h2>
-    <div class="grid">
-      <div>
-        <p>I'm a full-stack developer and Computer Science student. My favourite problems sit between backend architecture and product experience.</p>
-        <p>I have built a microservices video platform and a constraint-programming scheduler. I care about clean <abbr title="Application Programming Interface">API</abbr>s and maintainable code.</p>
-        <ul>
-          <li>Backend architecture, queues and distributed systems.</li>
-          <li>Clear communication and independent ownership.</li>
-          <li>Attention to code quality and documentation.</li>
-        </ul>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mohammad Hossam Gharib — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Mohammad Hossam Gharib, a Computer Science student and full-stack developer."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar" id="header-bar">
+        <a class="brand" href="index.html">mohammad_hossam</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-      <aside class="panel">
-        <h3>Quick facts</h3>
-        <dl>
-          <div><dt>Based in</dt><dd>Suez, Egypt</dd></div>
-          <div><dt>Studying</dt><dd>Computer Science</dd></div>
-          <div><dt>Focus</dt><dd>Distributed systems</dd></div>
-          <div><dt>Open to</dt><dd>Internships, freelance</dd></div>
-        </dl>
-      </aside>
-    </div>
-  </section>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow">// portfolio</p>
+        <h1>Hi, I'm Mohammad.<br />I build systems that scale.</h1>
+        <p>
+          Computer Science student at Galala University. I build scalable
+          backends, event-driven systems and interfaces that stay out of the
+          way.
+        </p>
+        <div class="actions">
+          <a class="button" href="projects.html">View projects</a>
+          <a class="button alt" href="blog.html">Read the blog</a>
+        </div>
+        <div class="meta">
+          <div><strong>Suez, Egypt</strong>based in</div>
+          <div><strong>Distributed systems</strong>current focus</div>
+        </div>
+      </section>
 
-  <section>
-    <p class="eyebrow">// work</p>
-    <h2>Selected projects</h2>
-    <div class="cards">
-      <article class="card">
-        <h3><a href="projects.html#vidflow">VidFlow</a></h3>
-        <span class="sub">microservices video platform</span>
-        <p>A NestJS gateway and a Go transcoding worker connected with gRPC and a Redis queue.</p>
-        <div class="tags"><span class="tag">NestJS</span><span class="tag">Go</span><span class="tag">gRPC</span></div>
-      </article>
-      <article class="card">
-        <h3><a href="projects.html#guhalls">GU Halls</a></h3>
-        <span class="sub">resource optimisation &amp; scheduling</span>
-        <p>A constraint-programming scheduler with Google OR-Tools and asynchronous workers.</p>
-        <div class="tags"><span class="tag">OR-Tools</span><span class="tag">Express</span><span class="tag">RabbitMQ</span></div>
-      </article>
-    </div>
-  </section>
+      <figure class="photo">
+        <img
+          src="images/programming.jpg"
+          alt="Programming code on a laptop screen"
+          width="1200"
+          height="801"
+          loading="lazy"
+        />
+      </figure>
 
-  <section>
-    <p class="eyebrow">// writing</p>
-    <h2>Latest posts</h2>
-    <ul class="posts">
-      <li><a href="blog.html#post-1"><time datetime="2026-05-12">May 12, 2026</time><strong>Designing VidFlow: an event-driven video pipeline</strong></a></li>
-      <li><a href="blog.html#post-2"><time datetime="2026-04-28">Apr 28, 2026</time><strong>Bounded concurrency in Go</strong></a></li>
-      <li><a href="blog.html#post-3"><time datetime="2026-04-09">Apr 09, 2026</time><strong>Building a terminal UI with CSS Grid</strong></a></li>
-    </ul>
-  </section>
+      <section>
+        <p class="eyebrow">// about</p>
+        <h2>About me</h2>
+        <div class="grid">
+          <div>
+            <p>
+              I'm a full-stack developer and Computer Science student. My
+              favourite problems sit between backend architecture and product
+              experience.
+            </p>
+            <p>
+              I have built a microservices video platform and a
+              constraint-programming scheduler. I care about clean
+              <abbr title="Application Programming Interface">API</abbr>s and
+              maintainable code.
+            </p>
+            <ul>
+              <li>Backend architecture, queues and distributed systems.</li>
+              <li>Clear communication and independent ownership.</li>
+              <li>Attention to code quality and documentation.</li>
+            </ul>
+          </div>
+          <aside class="panel">
+            <h3>Quick facts</h3>
+            <dl>
+              <div>
+                <dt>Based in</dt>
+                <dd>Suez, Egypt</dd>
+              </div>
+              <div>
+                <dt>Studying</dt>
+                <dd>Computer Science</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Distributed systems</dd>
+              </div>
+              <div>
+                <dt>Open to</dt>
+                <dd>Internships, freelance</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
 
-  <section class="panel">
-    <h2>Let's talk</h2>
-    <p>I'm open to internships, freelance projects and backend architecture conversations.</p>
-    <a class="button" href="contact.html">Contact me</a>
-  </section>
-</main>
-<footer><div class="bar"><p>© 2026 Mohammad Hossam Gharib · <a href="contact.html">Contact</a></p></div></footer>
-<a class="top" href="#top" aria-label="Back to top">↑</a>
-</body>
+      <section>
+        <p class="eyebrow">// work</p>
+        <h2>Selected projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3><a href="projects.html#vidflow">VidFlow</a></h3>
+            <span class="sub">microservices video platform</span>
+            <p>
+              A NestJS gateway and a Go transcoding worker connected with gRPC
+              and a Redis queue.
+            </p>
+            <div class="tags">
+              <span class="tag">NestJS</span><span class="tag">Go</span
+              ><span class="tag">gRPC</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3><a href="projects.html#guhalls">GU Halls</a></h3>
+            <span class="sub">resource optimisation &amp; scheduling</span>
+            <p>
+              A constraint-programming scheduler with Google OR-Tools and
+              asynchronous workers.
+            </p>
+            <div class="tags">
+              <span class="tag">OR-Tools</span><span class="tag">Express</span
+              ><span class="tag">RabbitMQ</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">// writing</p>
+        <h2>Latest posts</h2>
+        <ul class="posts">
+          <li>
+            <a href="blog.html#post-1"
+              ><time datetime="2026-05-12">May 12, 2026</time
+              ><strong
+                >Designing VidFlow: an event-driven video pipeline</strong
+              ></a
+            >
+          </li>
+          <li>
+            <a href="blog.html#post-2"
+              ><time datetime="2026-04-28">Apr 28, 2026</time
+              ><strong>Bounded concurrency in Go</strong></a
+            >
+          </li>
+          <li>
+            <a href="blog.html#post-3"
+              ><time datetime="2026-04-09">Apr 09, 2026</time
+              ><strong>Building a terminal UI with CSS Grid</strong></a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Let's talk</h2>
+        <p>
+          I'm open to internships, freelance projects and backend architecture
+          conversations.
+        </p>
+        <a class="button" href="contact.html">Contact me</a>
+      </section>
+    </main>
+    <footer>
+      <div class="bar">
+        <p>
+          © 2026 Mohammad Hossam Gharib · <a href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <a class="top" href="#top" aria-label="Back to top">↑</a>
+    <script src="js/main.js"></script>
+  </body>
 </html>

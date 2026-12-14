@@ -1,2 +1,3 @@
-# Course report is kept locally but is not part of the website repository.
-report/
+# Keep the report and screenshots with the project for submission.
+.DS_Store
+Thumbs.db
