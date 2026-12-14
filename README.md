@@ -16,8 +16,8 @@ page.
 
 1. **Blog reading list** — Save/remove blog posts, see the count in the header,
    open the saved posts in a drawer, and keep them after reload with
-   `localStorage`. The reading-list button and drawer are built only on the Blog
-   page.
+   `localStorage`. The reading-list button and drawer are available on every
+   page; Save buttons are only on blog posts.
 2. **Live search** — Filters the project/blog cards while typing.
 3. **Contact form validation** — Reads the form with `FormData`, prevents the
    default submit, shows inline error messages, and shows a success summary for a
@@ -34,7 +34,7 @@ projects.html                     Projects page
 blog.html                         Blog page (reading list)
 contact.html                      Contact page
 css/style.css                     MP1 styles + styles for the JS interfaces
-js/main.js                        All JavaScript (271 lines, one external file)
+js/main.js                        All JavaScript (269 lines, one external file)
 images/programming.jpg            Home page image
 favicon.ico                       Site icon
 report/                           Report (HTML, PDF and before/after screenshots)

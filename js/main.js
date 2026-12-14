@@ -1,5 +1,4 @@
 const STORAGE_KEY = 'mhg-reading-list-blog-v1';
-const isBlog = window.location.pathname.endsWith('blog.html');
 
 
 function createEl(tag, className = '', text = '') {
@@ -40,7 +39,6 @@ function removeSaved(id) {
 // ---------- header button and drawer ----------
 
 function buildReadingListUI() {
-  if (!isBlog) return;
   const bar = document.getElementById('header-bar');
   if (!bar) return;
   const toggle = document.createElement('button');

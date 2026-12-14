@@ -239,10 +239,11 @@
       JavaScript interfaces.
     </p>
     <p>
-      The JavaScript adds a reading list to the Blog page, live search to the
-      Projects and Blog pages, and client-side validation to the contact form. A
-      visitor can save blog posts, open the reading-list drawer, search for a
-      project or post, and submit the form. The form is a static demo: it
+      The JavaScript adds a reading list that is available from the header on
+      every page and saves blog posts. It also adds live search to the Projects
+      and Blog pages and client-side validation to the contact form. A visitor can
+      save blog posts, open the reading-list drawer, search for a project or post,
+      and submit the form. The form is a static demo: it
       validates the values but does not send them to a server. The FAQ uses native
       HTML <code>&lt;details&gt;</code> elements and needs no JavaScript.
     </p>
@@ -321,7 +322,7 @@
       <figcaption>
         The reading-list drawer after saving the first blog post. The saved item
         links back to its post and has a Remove button. The drawer is created by
-        JavaScript and is only built on the Blog page.
+        JavaScript and is available from the header on every page.
       </figcaption>
     </figure>
 
@@ -380,8 +381,8 @@
           <p>
             The same layout works on a phone. The project cards stack in one
             column, and the navigation wraps into the header. The reading-list
-            button is absent here because the reading list is built only on the
-            Blog page.
+            button is visible in the header on every page; saved posts open from
+            the drawer.
           </p>
           <p>
             The search toolbar and form use the existing responsive rules from
@@ -410,7 +411,7 @@
       <tbody>
         <tr>
           <td>One external script at the end of <code>&lt;body&gt;</code></td>
-          <td><code>index.html</code>, <code>projects.html</code>, <code>blog.html</code>, <code>contact.html</code>; <code>js/main.js</code> (271 lines)</td>
+          <td><code>index.html</code>, <code>projects.html</code>, <code>blog.html</code>, <code>contact.html</code>; <code>js/main.js</code> (269 lines)</td>
           <td>Every page loads the same external file after the footer; no inline event attributes.</td>
         </tr>
         <tr>
@@ -572,11 +573,11 @@
       buttons from that array. This means the DOM is never the source of truth.
     </p>
     <p>
-      <code>init()</code> at line 263 calls the setup functions in order:
+      <code>init()</code> calls the setup functions in order:
       <code>buildReadingListUI()</code>, <code>render()</code>,
       <code>setupClicks()</code>, <code>setupSearch()</code> and
-      <code>setupForm()</code>. The reading-list UI is built only when
-      <code>isBlog</code> is true. The body-level click listener in
+      <code>setupForm()</code>. The reading-list UI is built on every page; the
+      Save buttons are static in <code>blog.html</code>. The body-level click listener in
       <code>setupClicks()</code> is the delegation point: it handles the static
       blog Save buttons and the Remove buttons that <code>render()</code>
       creates later.
@@ -592,7 +593,7 @@
     <h2>6. How to run</h2>
     <ol>
       <li>Open <code>index.html</code> directly in a browser, or serve the folder with <code>python3 -m http.server 8000</code> and visit <code>http://localhost:8000</code>.</li>
-      <li>Open the Blog page and use the Save buttons; open the Reading list button in the header to see the drawer.</li>
+      <li>Use the Save buttons on the Blog page; the Reading list button in the header is available on every page.</li>
       <li>Try the search field on the Projects and Blog pages and submit the Contact form (empty and valid).</li>
       <li>Reload the Blog page to confirm the saved posts remain.</li>
       <li>To reset the demo, open DevTools → Application → Local Storage and delete <code>mhg-reading-list-blog-v1</code>.</li>

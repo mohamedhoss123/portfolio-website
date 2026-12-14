@@ -14,9 +14,9 @@ page, plus a small CSS section for the JavaScript-created interfaces.
 
 ## 2. Interactive features
 
-1. **Blog reading list** — Saves or removes a blog post, shows the saved count in
-   the header, lists saved posts in a drawer, and keeps them after reload with
-   `localStorage`.
+1. **Blog reading list** — Saves or removes a blog post from the Blog page, shows
+   the saved count in the header on every page, lists saved posts in a drawer, and
+   keeps them after reload with `localStorage`.
 2. **Live search** — Filters the project or blog cards as the visitor types.
 3. **Contact form validation** — Reads the form with `FormData`, prevents the
    default submit, shows inline errors for invalid fields, and shows a success
@@ -54,7 +54,7 @@ not part of the JavaScript feature list.
 
 | State | What the user sees | Screenshot |
 |---|---|---|
-| **Mobile view** | At 390px, the project cards stack in one column and the navigation wraps into the header. The reading-list button is absent because the reading list is built only on the Blog page. | `screenshots/09-mobile-home.png` |
+| **Mobile view** | At 390px, the project cards stack in one column and the navigation wraps into the header. The reading-list button is visible on every page. | `screenshots/09-mobile-home.png` |
 
 ## 4. Where each JavaScript requirement is used
 
@@ -62,7 +62,7 @@ All references are to `js/main.js` unless stated otherwise.
 
 | Requirement | File and line / function |
 |---|---|
-| One external script at the end of `<body>` | `index.html`, `projects.html`, `blog.html`, `contact.html`; `js/main.js` (271 lines) |
+| One external script at the end of `<body>` | `index.html`, `projects.html`, `blog.html`, `contact.html`; `js/main.js` (269 lines) |
 | `getElementById` | `buildReadingListUI()`, `setDrawer()`, `render()`, `setupClicks()`, `setupSearch()`, `setupForm()`, `showError()` |
 | `querySelector` | `setupClicks()` |
 | `querySelectorAll` | `render()`, `setupSearch()`, `clearFieldError()`, `clearFormErrors()` |
