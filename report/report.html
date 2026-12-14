@@ -395,229 +395,167 @@
     <!-- 4 -->
     <h2 class="page-break">4. Where each JavaScript requirement is used</h2>
     <p class="small">
-      All references are to <code>js/main.js</code> unless stated otherwise. The
-      function name is included so the line can be found even if the file is
-      formatted differently.
+      All references are to <code>js/main.js</code> unless stated otherwise.
+      References use function names so the table remains valid if the file is
+      reformatted.
     </p>
     <table class="requirement-table">
       <thead>
         <tr>
           <th>Requirement</th>
-          <th>File and line / function</th>
+          <th>File and function</th>
           <th>How it is used</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>One external script at the end of <code>&lt;body&gt;</code></td>
-          <td>
-            <code>index.html:175</code>, <code>projects.html:100</code>,
-            <code>blog.html:64</code>, <code>contact.html:273</code>;
-            <code>js/main.js:1–288</code>
-          </td>
+          <td><code>index.html</code>, <code>projects.html</code>, <code>blog.html</code>, <code>contact.html</code>; <code>js/main.js</code> (271 lines)</td>
           <td>Every page loads the same external file after the footer; no inline event attributes.</td>
         </tr>
         <tr>
           <td><code>getElementById</code></td>
-          <td>
-            <code>buildReadingListUI()</code> 44, 74–75;
-            <code>setDrawer()</code> 74–75, 81; <code>render()</code> 88, 91;
-            <code>setupClicks()</code> 155; <code>setupSearch()</code> 166;
-            <code>setupForm()</code> 189
-          </td>
-          <td>Finds the header bar, drawer, saved list, count, form and success box.</td>
+          <td><code>buildReadingListUI()</code>, <code>setDrawer()</code>, <code>render()</code>, <code>setupClicks()</code>, <code>setupSearch()</code>, <code>setupForm()</code>, <code>showError()</code></td>
+          <td>Finds the header bar, drawer, saved list, count, search input, form and success box.</td>
         </tr>
         <tr>
           <td><code>querySelector</code></td>
-          <td>
-            <code>addSaveButtons()</code> 125
-          </td>
-          <td>Selects the post heading inside each blog card.</td>
+          <td><code>setupClicks()</code></td>
+          <td>Finds the clicked blog card’s heading so its title can be saved.</td>
         </tr>
         <tr>
           <td><code>querySelectorAll</code></td>
-          <td>
-            <code>render()</code> 112; <code>addSaveButtons()</code> 124;
-            <code>setupSearch()</code> 167; <code>clearFieldError()</code>
-            264–265; <code>clearFormErrors()</code> 271–272
-          </td>
-          <td>Collects save buttons, blog cards, search cards and form errors.</td>
+          <td><code>render()</code>, <code>setupSearch()</code>, <code>clearFieldError()</code>, <code>clearFormErrors()</code></td>
+          <td>Collects Save buttons, search cards and form-error elements.</td>
         </tr>
         <tr>
           <td><code>parentElement</code></td>
-          <td>
-            <code>showError()</code> 253
-          </td>
+          <td><code>showError()</code></td>
           <td>Moves from a radio or checkbox to its surrounding row to place the error message.</td>
         </tr>
         <tr>
           <td><code>children</code></td>
-          <td><code>render()</code> 105</td>
+          <td><code>render()</code></td>
           <td>Clears the old saved rows before appending the new fragment.</td>
         </tr>
         <tr>
           <td><code>closest</code></td>
-          <td><code>setupClicks()</code> 143, 149, 154, 159</td>
-          <td>Finds the clicked Save button, Remove button, drawer toggle or Close/link from the event target.</td>
+          <td><code>setupClicks()</code></td>
+          <td>Finds the clicked Save button, its blog card, the Remove button, the drawer toggle or the Close/link.</td>
         </tr>
         <tr>
           <td><code>nextElementSibling</code></td>
-          <td><code>render()</code> 90</td>
+          <td><code>render()</code></td>
           <td>Gets the empty-state message that follows the saved list in the drawer.</td>
         </tr>
         <tr>
           <td><code>textContent</code></td>
-          <td>
-            <code>createEl()</code> 8; <code>render()</code> 109, 115;
-            <code>addSaveButtons()</code> 128, 134; <code>setupSearch()</code>
-            172
-          </td>
-          <td>Writes item titles, counts and button text; reads card text for search.</td>
+          <td><code>createEl()</code>, <code>render()</code>, <code>setupClicks()</code>, <code>setupSearch()</code></td>
+          <td>Writes item titles, counts and button text; reads the post title and card text.</td>
         </tr>
         <tr>
           <td><code>setAttribute</code></td>
-          <td>
-            <code>buildReadingListUI()</code> 50–51, 59; <code>setDrawer()</code>
-            78; <code>render()</code> 101, 116; <code>addSaveButtons()</code>
-            132; <code>setupForm()</code> 232; <code>showError()</code> 257
-          </td>
+          <td><code>buildReadingListUI()</code>, <code>setDrawer()</code>, <code>render()</code>, <code>setupForm()</code>, <code>showError()</code></td>
           <td>Sets ARIA state, labels and the form’s role/error state.</td>
         </tr>
         <tr>
           <td><code>dataset</code></td>
-          <td>
-            <code>render()</code> 100, 113; <code>addSaveButtons()</code> 128,
-            133–134; <code>setupClicks()</code> 145, 151;
-            <code>setupSearch()</code> 172; <code>showError()</code> 255
-          </td>
-          <td>Stores each post’s id and title on the button, the search text on each card, and the error key.</td>
+          <td><code>render()</code>, <code>setupClicks()</code>, <code>showError()</code></td>
+          <td>Stores each saved post’s id and the error key.</td>
         </tr>
         <tr>
           <td><code>classList</code> — add, remove, toggle</td>
-          <td>
-            <code>setDrawer()</code> 79–80; <code>render()</code> 114
-          </td>
+          <td><code>setDrawer()</code>, <code>render()</code></td>
           <td>Adds/removes the drawer-open class and toggles the saved state on buttons.</td>
         </tr>
         <tr>
           <td><code>style</code></td>
-          <td><code>setupSearch()</code> 173</td>
+          <td><code>setupSearch()</code></td>
           <td>Sets <code>card.style.display</code> to show or hide a search result.</td>
         </tr>
         <tr>
           <td><code>createElement</code></td>
-          <td>
-            <code>createEl()</code> 6; <code>buildReadingListUI()</code> 46, 55
-            (and every <code>createEl()</code> call)
-          </td>
-          <td>Creates the header button, drawer, saved rows, Save buttons, errors and success box.</td>
+          <td><code>createEl()</code>, <code>buildReadingListUI()</code></td>
+          <td>Creates the header button, drawer, saved rows, errors and success box.</td>
         </tr>
         <tr>
           <td><code>append</code></td>
-          <td>
-            <code>buildReadingListUI()</code> 54, 70; <code>render()</code>
-            102–103, 106; <code>addSaveButtons()</code> 135;
-            <code>setupForm()</code> 233
-          </td>
-          <td>Adds the button to the header, the drawer to the body, rows to the fragment and the button to each card.</td>
+          <td><code>buildReadingListUI()</code>, <code>render()</code>, <code>setupForm()</code></td>
+          <td>Adds the button to the header, the drawer to the body, rows to the fragment and the success box.</td>
         </tr>
         <tr>
           <td><code>prepend</code></td>
-          <td><code>setupForm()</code> 241</td>
+          <td><code>setupForm()</code></td>
           <td>Places the success summary at the top of the form.</td>
         </tr>
         <tr>
           <td><code>remove</code></td>
-          <td>
-            <code>render()</code> 105; <code>setupForm()</code> 205;
-            <code>clearFieldError()</code> 264; <code>clearFormErrors()</code>
-            271
-          </td>
+          <td><code>render()</code>, <code>setupForm()</code>, <code>clearFieldError()</code>, <code>clearFormErrors()</code></td>
           <td>Removes old saved rows, old success boxes and field-error messages.</td>
         </tr>
         <tr>
           <td><code>DocumentFragment</code></td>
-          <td><code>render()</code> 93, 106</td>
+          <td><code>render()</code></td>
           <td>Builds all saved rows off-screen and appends them in one operation.</td>
         </tr>
         <tr>
           <td><code>click</code></td>
-          <td><code>setupClicks()</code> 142</td>
+          <td><code>setupClicks()</code></td>
           <td>Handles the delegated body clicks.</td>
         </tr>
         <tr>
           <td><code>input</code></td>
-          <td><code>setupSearch()</code> 176; <code>setupForm()</code> 244</td>
+          <td><code>setupSearch()</code>, <code>setupForm()</code></td>
           <td>Filters as the visitor types and clears a field’s error while editing.</td>
         </tr>
         <tr>
           <td><code>keydown</code></td>
-          <td><code>setupSearch()</code> 177</td>
+          <td><code>setupSearch()</code></td>
           <td>Clears the search when the visitor presses Escape.</td>
         </tr>
         <tr>
           <td><code>submit</code></td>
-          <td><code>setupForm()</code> 192</td>
+          <td><code>setupForm()</code></td>
           <td>Runs the custom validation instead of the browser’s default submit.</td>
         </tr>
         <tr>
           <td>Event object: <code>target</code>, <code>key</code></td>
-          <td>
-            <code>setupClicks()</code> 143, 149, 154, 159;
-            <code>setupForm()</code> 245; <code>setupSearch()</code> 178
-          </td>
+          <td><code>setupClicks()</code>, <code>setupForm()</code>, <code>setupSearch()</code></td>
           <td>Reads the clicked element from <code>event.target</code> and the pressed key from <code>event.key</code>.</td>
         </tr>
         <tr>
           <td>Event delegation on a parent</td>
-          <td><code>setupClicks()</code> 142–162</td>
-          <td>
-            One body listener handles blog Save buttons and the Remove buttons
-            created later by <code>render()</code>.
-          </td>
+          <td><code>setupClicks()</code></td>
+          <td>One body listener handles the blog Save buttons and the Remove buttons created later by <code>render()</code>.</td>
         </tr>
         <tr>
           <td><code>FormData</code></td>
-          <td><code>setupForm()</code> 194</td>
+          <td><code>setupForm()</code></td>
           <td>Reads all form values by their <code>name</code> attributes.</td>
         </tr>
         <tr>
           <td><code>preventDefault()</code></td>
-          <td><code>setupForm()</code> 193</td>
+          <td><code>setupForm()</code></td>
           <td>Stops the static form from navigating or reloading the page.</td>
         </tr>
         <tr>
           <td>Validation and on-page messages</td>
-          <td>
-            <code>setupForm()</code> 207–228; <code>showError()</code> 249–258;
-            <code>clearFieldError()</code> 260–268;
-            <code>clearFormErrors()</code> 270–277
-          </td>
-          <td>
-            Checks the name length, email pattern, password length, project type,
-            engagement, summary length and consent; displays and clears inline
-            errors.
-          </td>
+          <td><code>setupForm()</code>, <code>showError()</code>, <code>clearFieldError()</code>, <code>clearFormErrors()</code></td>
+          <td>Checks the name length, email pattern, password length, project type, engagement, summary length and consent; displays and clears inline errors.</td>
         </tr>
         <tr>
           <td>State array</td>
-          <td>
-            <code>savedItems</code> 14–20; <code>toggleSaved()</code> 27–33;
-            <code>removeSaved()</code> 35–39
-          </td>
+          <td><code>savedItems</code>, <code>toggleSaved()</code>, <code>removeSaved()</code></td>
           <td>The saved blog posts are kept in one array; every change updates that array first.</td>
         </tr>
         <tr>
           <td><code>render()</code></td>
-          <td><code>render()</code> 87–120</td>
+          <td><code>render()</code></td>
           <td>Clears the list, redraws it from <code>savedItems</code>, updates the count and syncs every Save button.</td>
         </tr>
         <tr>
           <td><code>localStorage</code></td>
-          <td>
-            <code>savedItems</code> 14–20; <code>saveAndRender()</code> 22–25;
-            key <code>mhg-reading-list-blog-v1</code> line 1
-          </td>
+          <td><code>savedItems</code> load block, <code>saveAndRender()</code>; key <code>mhg-reading-list-blog-v1</code></td>
           <td>Loads the saved posts on page load and saves them after every change.</td>
         </tr>
       </tbody>
@@ -634,15 +572,14 @@
       buttons from that array. This means the DOM is never the source of truth.
     </p>
     <p>
-      <code>init()</code> at line 279 calls the setup functions in order:
-      <code>buildReadingListUI()</code>, <code>addSaveButtons()</code>,
-      <code>render()</code>, <code>setupClicks()</code>,
-      <code>setupSearch()</code> and <code>setupForm()</code>. The reading-list
-      UI and Save buttons are built only
-      when <code>isBlog</code> is true. The body-level click listener in
-      <code>setupClicks()</code> is the delegation point: it handles the Save
-      buttons that <code>addSaveButtons()</code> adds at startup and the Remove
-      buttons that <code>render()</code> creates later.
+      <code>init()</code> at line 263 calls the setup functions in order:
+      <code>buildReadingListUI()</code>, <code>render()</code>,
+      <code>setupClicks()</code>, <code>setupSearch()</code> and
+      <code>setupForm()</code>. The reading-list UI is built only when
+      <code>isBlog</code> is true. The body-level click listener in
+      <code>setupClicks()</code> is the delegation point: it handles the static
+      blog Save buttons and the Remove buttons that <code>render()</code>
+      creates later.
     </p>
     <p>
       The form calls <code>preventDefault()</code>, reads values with

@@ -117,33 +117,17 @@ function render() {
   });
 }
 
-// ---------- add a Save button to every blog post ----------
-
-function addSaveButtons() {
-  if (!isBlog) return;
-  document.querySelectorAll('.case').forEach((card) => {
-    const heading = card.querySelector('h2');
-    if (!heading) return;
-    // Store the searchable text before the Save button changes it.
-    card.dataset.search = card.textContent.toLowerCase();
-    if (!card.id) return;
-    const button = createEl('button', 'save-btn', 'Save');
-    button.type = 'button';
-    button.setAttribute('aria-pressed', 'false');
-    button.dataset.id = card.id;
-    button.dataset.title = heading.textContent.trim();
-    card.append(button);
-  });
-}
-
 // ---------- one delegated click listener ----------
 
 function setupClicks() {
   document.body.addEventListener('click', (event) => {
     const saveButton = event.target.closest('.save-btn');
     if (saveButton) {
-      const { id, title } = saveButton.dataset;
-      toggleSaved({ id, title });
+      const card = saveButton.closest('.case');
+      toggleSaved({
+        id: saveButton.dataset.id,
+        title: card.querySelector('h2').textContent.trim(),
+      });
       return;
     }
     const removeButton = event.target.closest('.saved-remove');
@@ -169,7 +153,7 @@ function setupSearch() {
   const update = () => {
     const term = input.value.trim().toLowerCase();
     cards.forEach((card) => {
-      const text = card.dataset.search || card.textContent.toLowerCase();
+      const text = card.textContent.toLowerCase();
       card.style.display = text.includes(term) ? '' : 'none';
     });
   };
@@ -278,7 +262,6 @@ function clearFormErrors(form) {
 
 function init() {
   buildReadingListUI();
-  addSaveButtons();
   render();
   setupClicks();
   setupSearch();

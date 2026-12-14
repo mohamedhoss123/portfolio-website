@@ -34,7 +34,7 @@ projects.html                     Projects page
 blog.html                         Blog page (reading list)
 contact.html                      Contact page
 css/style.css                     MP1 styles + styles for the JS interfaces
-js/main.js                        All JavaScript (288 lines, one external file)
+js/main.js                        All JavaScript (271 lines, one external file)
 images/programming.jpg            Home page image
 favicon.ico                       Site icon
 report/                           Report (HTML, PDF and before/after screenshots)

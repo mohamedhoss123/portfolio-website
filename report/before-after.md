@@ -62,33 +62,33 @@ All references are to `js/main.js` unless stated otherwise.
 
 | Requirement | File and line / function |
 |---|---|
-| One external script at the end of `<body>` | `index.html:175`, `projects.html:100`, `blog.html:64`, `contact.html:273`; `js/main.js:1–288` |
-| `getElementById` | `buildReadingListUI()` 44, 74–75; `setDrawer()` 74–75, 81; `render()` 88, 91; `setupClicks()` 155; `setupSearch()` 166; `setupForm()` 189 |
-| `querySelector` | `addSaveButtons()` 125 |
-| `querySelectorAll` | `render()` 112; `addSaveButtons()` 124; `setupSearch()` 167; `clearFieldError()` 264–265; `clearFormErrors()` 271–272 |
-| `parentElement` | `showError()` 253 |
-| `children` | `render()` 105 |
-| `closest` | `setupClicks()` 143, 149, 154, 159 |
-| `nextElementSibling` | `render()` 90 |
-| `textContent` | `createEl()` 8; `render()` 109, 115; `addSaveButtons()` 128, 134; `setupSearch()` 172 |
-| `setAttribute` | `buildReadingListUI()` 50–51, 59; `setDrawer()` 78; `render()` 101, 116; `addSaveButtons()` 132; `setupForm()` 232; `showError()` 257 |
-| `dataset` | `render()` 100, 113; `addSaveButtons()` 128, 133–134; `setupClicks()` 145, 151; `setupSearch()` 172; `showError()` 255 |
-| `classList.add` / `remove` / `toggle` | `setDrawer()` 79–80; `render()` 114 |
-| `style` | `setupSearch()` 173 (`card.style.display`) |
-| `createElement` | `createEl()` 6; `buildReadingListUI()` 46, 55 (and every `createEl()` call) |
-| `append` | `buildReadingListUI()` 54, 70; `render()` 102–103, 106; `addSaveButtons()` 135; `setupForm()` 233 |
-| `prepend` | `setupForm()` 241 |
-| `remove` | `render()` 105; `setupForm()` 205; `clearFieldError()` 264; `clearFormErrors()` 271 |
-| `DocumentFragment` | `render()` 93, 106 |
-| `click` | `setupClicks()` 142 |
-| `input` | `setupSearch()` 176; `setupForm()` 244 |
-| `keydown` | `setupSearch()` 177 |
-| `submit` | `setupForm()` 192 |
-| `event.target` / `event.key` | `setupClicks()` 143, 149, 154, 159; `setupForm()` 245; `setupSearch()` 178 |
-| Event delegation on a parent | `setupClicks()` 142–162 |
-| `FormData` | `setupForm()` 194 |
-| `preventDefault()` | `setupForm()` 193 |
-| Validation and on-page messages | `setupForm()` 207–228; `showError()` 249–258; `clearFieldError()` 260–268; `clearFormErrors()` 270–277 |
-| State array | `savedItems` 14–20; `toggleSaved()` 27–33; `removeSaved()` 35–39 |
-| `render()` | `render()` 87–120 |
-| `localStorage` | `savedItems` 14–20; `saveAndRender()` 22–25; key `mhg-reading-list-blog-v1` line 1 |
+| One external script at the end of `<body>` | `index.html`, `projects.html`, `blog.html`, `contact.html`; `js/main.js` (271 lines) |
+| `getElementById` | `buildReadingListUI()`, `setDrawer()`, `render()`, `setupClicks()`, `setupSearch()`, `setupForm()`, `showError()` |
+| `querySelector` | `setupClicks()` |
+| `querySelectorAll` | `render()`, `setupSearch()`, `clearFieldError()`, `clearFormErrors()` |
+| `parentElement` | `showError()` |
+| `children` | `render()` |
+| `closest` | `setupClicks()` |
+| `nextElementSibling` | `render()` |
+| `textContent` | `createEl()`, `render()`, `setupClicks()`, `setupSearch()` |
+| `setAttribute` | `buildReadingListUI()`, `setDrawer()`, `render()`, `setupForm()`, `showError()` |
+| `dataset` | `render()`, `setupClicks()`, `showError()` |
+| `classList.add` / `remove` / `toggle` | `setDrawer()`, `render()` |
+| `style` | `setupSearch()` (`card.style.display`) |
+| `createElement` | `createEl()`, `buildReadingListUI()` |
+| `append` | `buildReadingListUI()`, `render()`, `setupForm()` |
+| `prepend` | `setupForm()` |
+| `remove` | `render()`, `setupForm()`, `clearFieldError()`, `clearFormErrors()` |
+| `DocumentFragment` | `render()` |
+| `click` | `setupClicks()` |
+| `input` | `setupSearch()`, `setupForm()` |
+| `keydown` | `setupSearch()` |
+| `submit` | `setupForm()` |
+| `event.target` / `event.key` | `setupClicks()`, `setupForm()`, `setupSearch()` |
+| Event delegation on a parent | `setupClicks()` |
+| `FormData` | `setupForm()` |
+| `preventDefault()` | `setupForm()` |
+| Validation and on-page messages | `setupForm()`, `showError()`, `clearFieldError()`, `clearFormErrors()` |
+| State array | `savedItems`, `toggleSaved()`, `removeSaved()` |
+| `render()` | `render()` |
+| `localStorage` | `savedItems` load block, `saveAndRender()`; key `mhg-reading-list-blog-v1` |

@@ -41,6 +41,7 @@
     <h2>Designing VidFlow: an event-driven video pipeline</h2>
     <p>Transcoding is slow and CPU-heavy, so the API never waits for it. VidFlow accepts an upload, returns a job id, and lets a Go worker do the heavy lifting. A Redis queue handles retries while gRPC keeps both services on the same contract.</p>
     <div class="tags"><span class="tag">NestJS</span><span class="tag">Go</span><span class="tag">gRPC</span></div>
+    <button class="save-btn" type="button" data-id="post-1" aria-pressed="false">Save</button>
   </article>
 
   <article class="case" id="post-2">
@@ -48,6 +49,7 @@
     <h2>Bounded concurrency in Go: a worker pool that behaves</h2>
     <p>Spawning one goroutine per job is easy until 400 uploads arrive at once. A fixed worker pool, a buffered jobs channel and a context keep memory flat and make shutdown predictable.</p>
     <div class="tags"><span class="tag">Go</span><span class="tag">channels</span><span class="tag">context</span></div>
+    <button class="save-btn" type="button" data-id="post-2" aria-pressed="false">Save</button>
   </article>
 
   <article class="case" id="post-3">
@@ -55,6 +57,7 @@
     <h2>Building a terminal UI with CSS Grid (no JavaScript)</h2>
     <p>CSS Grid handles the two-dimensional layouts, Flexbox handles rows of buttons and tags, and a small set of custom properties keeps the black-and-white theme consistent.</p>
     <div class="tags"><span class="tag">CSS Grid</span><span class="tag">Flexbox</span><span class="tag">custom properties</span></div>
+    <button class="save-btn" type="button" data-id="post-3" aria-pressed="false">Save</button>
   </article>
 
   <p><a class="button" href="contact.html">Talk about a post</a></p>
