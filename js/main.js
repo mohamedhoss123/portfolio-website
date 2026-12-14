@@ -244,12 +244,6 @@ function setupForm() {
   form.addEventListener('input', (event) => {
     if (event.target.matches('input, select, textarea')) clearFieldError(event.target);
   });
-  form.addEventListener('reset', () => {
-    window.setTimeout(() => {
-      clearFormErrors(form);
-      document.getElementById('form-success')?.remove();
-    }, 0);
-  });
 }
 
 function showError(id, message) {

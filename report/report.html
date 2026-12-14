@@ -413,7 +413,7 @@
           <td>
             <code>index.html:175</code>, <code>projects.html:100</code>,
             <code>blog.html:64</code>, <code>contact.html:273</code>;
-            <code>js/main.js:1–294</code>
+            <code>js/main.js:1–288</code>
           </td>
           <td>Every page loads the same external file after the footer; no inline event attributes.</td>
         </tr>
@@ -439,14 +439,14 @@
           <td>
             <code>render()</code> 112; <code>addSaveButtons()</code> 124;
             <code>setupSearch()</code> 167; <code>clearFieldError()</code>
-            270–271; <code>clearFormErrors()</code> 277–278
+            264–265; <code>clearFormErrors()</code> 271–272
           </td>
           <td>Collects save buttons, blog cards, search cards and form errors.</td>
         </tr>
         <tr>
           <td><code>parentElement</code></td>
           <td>
-            <code>showError()</code> 259
+            <code>showError()</code> 253
           </td>
           <td>Moves from a radio or checkbox to its surrounding row to place the error message.</td>
         </tr>
@@ -479,7 +479,7 @@
           <td>
             <code>buildReadingListUI()</code> 50–51, 59; <code>setDrawer()</code>
             78; <code>render()</code> 101, 116; <code>addSaveButtons()</code>
-            132; <code>setupForm()</code> 232; <code>showError()</code> 263
+            132; <code>setupForm()</code> 232; <code>showError()</code> 257
           </td>
           <td>Sets ARIA state, labels and the form’s role/error state.</td>
         </tr>
@@ -488,7 +488,7 @@
           <td>
             <code>render()</code> 100, 113; <code>addSaveButtons()</code> 128,
             133–134; <code>setupClicks()</code> 145, 151;
-            <code>setupSearch()</code> 172; <code>showError()</code> 261
+            <code>setupSearch()</code> 172; <code>showError()</code> 255
           </td>
           <td>Stores each post’s id and title on the button, the search text on each card, and the error key.</td>
         </tr>
@@ -529,9 +529,9 @@
         <tr>
           <td><code>remove</code></td>
           <td>
-            <code>render()</code> 105; <code>setupForm()</code> 205, 250;
-            <code>clearFieldError()</code> 270; <code>clearFormErrors()</code>
-            277
+            <code>render()</code> 105; <code>setupForm()</code> 205;
+            <code>clearFieldError()</code> 264; <code>clearFormErrors()</code>
+            271
           </td>
           <td>Removes old saved rows, old success boxes and field-error messages.</td>
         </tr>
@@ -589,9 +589,9 @@
         <tr>
           <td>Validation and on-page messages</td>
           <td>
-            <code>setupForm()</code> 207–228; <code>showError()</code> 255–264;
-            <code>clearFieldError()</code> 266–274;
-            <code>clearFormErrors()</code> 276–283
+            <code>setupForm()</code> 207–228; <code>showError()</code> 249–258;
+            <code>clearFieldError()</code> 260–268;
+            <code>clearFormErrors()</code> 270–277
           </td>
           <td>
             Checks the name length, email pattern, password length, project type,
@@ -634,7 +634,7 @@
       buttons from that array. This means the DOM is never the source of truth.
     </p>
     <p>
-      <code>init()</code> at line 285 calls the setup functions in order:
+      <code>init()</code> at line 279 calls the setup functions in order:
       <code>buildReadingListUI()</code>, <code>addSaveButtons()</code>,
       <code>render()</code>, <code>setupClicks()</code>,
       <code>setupSearch()</code> and <code>setupForm()</code>. The reading-list
